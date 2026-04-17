@@ -39,3 +39,14 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# claude code memory
+.claude/
+
+# local asset source copies (not needed — app uses public/images/)
+/cirkulart/
+/exercises/
+/gmp/
+/photos/
+/portfolio-v2-starter/
+/reference/
